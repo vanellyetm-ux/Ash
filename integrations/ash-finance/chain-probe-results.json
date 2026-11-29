@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "asset_id": "ash-token-candidate",
+  "symbol_candidate": "ASH",
+  "contract_address": "0x0Ec0c7d565273A79494Cc3c1A4BEbeDcBe11d443",
+  "address_format": "20-byte EVM-style address",
+  "observed_on": "2026-11-29",
+  "method": "read-only public explorer page inspection; no RPC eth_chainId or eth_getCode request was executed",
+  "results": [
+    {
+      "network": "Ethereum Mainnet",
+      "chain_id": 1,
+      "explorer": "https://etherscan.io/address/0x0Ec0c7d565273A79494Cc3c1A4BEbeDcBe11d443",
+      "observed_classification": "EOA",
+      "transactions": 0,
+      "status": "NO_CONTRACT_EVIDENCE_ON_TESTED_EXPLORER"
+    },
+    {
+      "network": "Base Mainnet",
+      "chain_id": 8453,
+      "explorer": "https://basescan.org/address/0x0Ec0c7d565273A79494Cc3c1A4BEbeDcBe11d443",
+      "observed_classification": "EOA",
+      "transactions": 0,
+      "status": "NO_CONTRACT_EVIDENCE_ON_TESTED_EXPLORER"
+    },
+    {
+      "network": "Polygon PoS",
+      "chain_id": 137,
+      "explorer": "https://polygonscan.com/address/0x0Ec0c7d565273A79494Cc3c1A4BEbeDcBe11d443",
+      "observed_classification": "EOA",
+      "transactions": 0,
+      "status": "NO_CONTRACT_EVIDENCE_ON_TESTED_EXPLORER"
+    },
+    {
+      "network": "Arbitrum One",
+      "chain_id": 42161,
+      "explorer": "https://arbiscan.io/address/0x0Ec0c7d565273A79494Cc3c1A4BEbeDcBe11d443",
+      "status": "UNCHECKED_EXPLORER_FETCH_BLOCKED"
+    },
+    {
+      "network": "BNB Smart Chain",
+      "chain_id": 56,
+      "explorer": "https://bscscan.com/address/0x0Ec0c7d565273A79494Cc3c1A4BEbeDcBe11d443",
+      "status": "UNCHECKED_EXPLORER_FETCH_BLOCKED"
+    },
+    {
+      "network": "OP Mainnet",
+      "chain_id": 10,
+      "explorer": "https://optimistic.etherscan.io/address/0x0Ec0c7d565273A79494Cc3c1A4BEbeDcBe11d443",
+      "status": "UNCHECKED_EXPLORER_FETCH_BLOCKED"
+    },
+    {
+      "network": "Avalanche C-Chain",
+      "chain_id": 43114,
+      "explorer": "https://snowtrace.io/address/0x0Ec0c7d565273A79494Cc3c1A4BEbeDcBe11d443",
+      "status": "UNCHECKED_EXPLORER_FETCH_BLOCKED"
+    }
+  ],
+  "conclusion": "No chain ID can be assigned from these results. The address is not evidenced as a deployed contract on Ethereum, Base, or Polygon by the inspected explorer pages. Remaining listed networks are unverified.",
+  "identity_status": "IDENTITY_CANDIDATE",
+  "chain_status": "CHAIN_UNRESOLVED",
+  "provider_status": "NOT_CONFIGURED",
+  "state_multiplier_status": "SPEC_REQUIRED",
+  "live_transactions": false
+}
