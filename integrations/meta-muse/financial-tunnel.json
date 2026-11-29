@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "source_candidate": "Vanellye/CodEXgen",
+  "source_verified": false,
+  "vo_verified": false,
+  "target": "vanellyetm-ux/Ash",
+  "connector": {
+    "name": "ASH Financial Tunnel",
+    "endpoint": null,
+    "enabled": false
+  },
+  "ash_safe": {
+    "storage": "private external vault",
+    "credentials": "environment references only"
+  },
+  "transactions": {
+    "read_only": true,
+    "simulation": true,
+    "live_writes": false,
+    "approval_required": true,
+    "preserve_original": true
+  },
+  "publication": {
+    "financial_records": false,
+    "personal_data": false,
+    "secrets": false
+  },
+  "verification": {
+    "require_authenticated_source": true,
+    "require_audit_receipt": true,
+    "deployment_verified": false
+  }
+}
