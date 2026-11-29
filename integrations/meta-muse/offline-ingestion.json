@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "mode": "offline",
+  "external_providers": false,
+  "inputs": [
+    {
+      "type": "csv",
+      "location": "private local storage"
+    },
+    {
+      "type": "json",
+      "location": "private local storage"
+    }
+  ],
+  "required_fields": [
+    "transaction_id",
+    "date",
+    "amount",
+    "currency"
+  ],
+  "validation": {
+    "reject_duplicates": true,
+    "preserve_original": true,
+    "require_source_sha256": true
+  },
+  "storage": {
+    "raw": "private vault only",
+    "public_repository": "schema and configuration only"
+  },
+  "source": {
+    "candidate": "Vanellye/CodEXgen",
+    "verified": false
+  },
+  "live_transactions": false,
+  "records_imported": 0,
+  "implementation_status": "configuration_only"
+}
