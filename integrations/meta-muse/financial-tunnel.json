@@ -26,7 +26,12 @@
     "isolation": "one_adapter_per_provider_and_capability",
     "silent_failover": false,
     "provider_change_requires_new_preview": true,
-    "provider_statuses": ["NOT_CONFIGURED", "SANDBOX_READY", "TESTNET_READY", "LIVE_READY"]
+    "provider_statuses": [
+      "NOT_CONFIGURED",
+      "SANDBOX_READY",
+      "TESTNET_READY",
+      "LIVE_READY"
+    ]
   },
   "ledger": {
     "double_entry": true,
@@ -37,8 +42,7 @@
   "governance": {
     "approval_policy_engine": true,
     "evidence_validator": true,
-    "human_authorization": true,
-    "pons_dependency": false
+    "human_authorization": true
   },
   "publication": {
     "financial_records": false,
