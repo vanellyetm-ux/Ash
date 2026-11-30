@@ -1,24 +1,44 @@
 {
-  "version": 1,
+  "version": 2,
   "source_candidate": "Vanellye/CodEXgen",
   "source_verified": false,
-  "vo_verified": false,
   "target": "vanellyetm-ux/Ash",
   "connector": {
     "name": "ASH Financial Tunnel",
+    "enabled": true,
+    "mode": "INTERNAL_SIMULATOR",
     "endpoint": null,
-    "enabled": false
+    "runtime_status": "CONFIGURED_PENDING_IMPLEMENTATION"
   },
   "ash_safe": {
     "storage": "private external vault",
-    "credentials": "environment references only"
+    "credentials": "environment references only",
+    "secret_values_in_repository": false
   },
-  "transactions": {
-    "read_only": true,
-    "simulation": true,
+  "execution": {
+    "mode": "SIMULATION_ONLY",
+    "synthetic_records_only": true,
+    "live_transactions": false,
     "live_writes": false,
-    "approval_required": true,
-    "preserve_original": true
+    "transaction_authorization_required_for_future_live_operations": true
+  },
+  "provider_policy": {
+    "isolation": "one_adapter_per_provider_and_capability",
+    "silent_failover": false,
+    "provider_change_requires_new_preview": true,
+    "provider_statuses": ["NOT_CONFIGURED", "SANDBOX_READY", "TESTNET_READY", "LIVE_READY"]
+  },
+  "ledger": {
+    "double_entry": true,
+    "append_only": true,
+    "reconciliation_required": true,
+    "audit_receipt_required": true
+  },
+  "governance": {
+    "approval_policy_engine": true,
+    "evidence_validator": true,
+    "human_authorization": true,
+    "pons_dependency": false
   },
   "publication": {
     "financial_records": false,
