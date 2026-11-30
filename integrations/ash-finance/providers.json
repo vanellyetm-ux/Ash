@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "registry_status": "CONFIGURED_CANDIDATES",
+  "default_environment": "INTERNAL_SIMULATOR",
+  "execution_mode": "SIMULATION_ONLY",
+  "providers": [
+    {"provider_id":"plaid","family":"bank_data","status":"NOT_CONFIGURED","capabilities":["account.discovery","account.read","balance.read","transaction.history.read"]},
+    {"provider_id":"finicity","family":"bank_data","status":"NOT_CONFIGURED","capabilities":["account.discovery","account.read","balance.read","transaction.history.read"]},
+    {"provider_id":"mx","family":"bank_data","status":"NOT_CONFIGURED","capabilities":["account.discovery","account.read","balance.read","transaction.history.read"]},
+    {"provider_id":"teller","family":"bank_data","status":"NOT_CONFIGURED","capabilities":["account.discovery","account.read","balance.read","transaction.history.read"]},
+    {"provider_id":"akoya","family":"bank_data","status":"NOT_CONFIGURED","capabilities":["account.discovery","account.read","balance.read","transaction.history.read"]},
+    {"provider_id":"wise","family":"payments","status":"NOT_CONFIGURED","capabilities":["payment.quote","beneficiary.manage","bank.transfer.submit","fx.quote"]},
+    {"provider_id":"stripe","family":"payments","status":"NOT_CONFIGURED","capabilities":["payment.intent","payin","payout","webhook.events"]},
+    {"provider_id":"dwolla","family":"payments","status":"NOT_CONFIGURED","capabilities":["bank.transfer.submit","transfer.status","webhook.events"]},
+    {"provider_id":"modern_treasury","family":"payments","status":"NOT_CONFIGURED","capabilities":["payment.order","ledger.reconciliation"]},
+    {"provider_id":"adyen","family":"payments","status":"NOT_CONFIGURED","capabilities":["payin","payout","payment.status"]},
+    {"provider_id":"coinbase","family":"exchange","status":"NOT_CONFIGURED","capabilities":["market.quote","order.preview","order.submit","account.read"]},
+    {"provider_id":"kraken","family":"exchange","status":"NOT_CONFIGURED","capabilities":["market.quote","order.preview","order.submit","account.read"]},
+    {"provider_id":"gemini","family":"exchange","status":"NOT_CONFIGURED","capabilities":["market.quote","order.preview","order.submit","account.read"]},
+    {"provider_id":"binance","family":"exchange","status":"NOT_CONFIGURED","capabilities":["market.quote","order.preview","order.submit","account.read"]},
+    {"provider_id":"fireblocks","family":"custody","status":"NOT_CONFIGURED","capabilities":["custody.policy","wallet.operations","provider_managed_signing"]},
+    {"provider_id":"coinbase_cdp","family":"custody_and_chain","status":"NOT_CONFIGURED","capabilities":["wallet.create","chain.read","testnet.broadcast"]},
+    {"provider_id":"bitcoin_node","family":"blockchain","status":"NOT_CONFIGURED","capabilities":["chain.read","transaction.construct","transaction.broadcast","confirmation.read"]},
+    {"provider_id":"ethereum_rpc","family":"blockchain","status":"NOT_CONFIGURED","capabilities":["chain.read","eth_chainId","eth_getCode","eth_call","transaction.broadcast"]}
+  ],
+  "policy": {
+    "provider_isolation": true,
+    "capability_allowlists": true,
+    "verified_endpoint_required": true,
+    "credential_reference_required": true,
+    "no_secret_values": true,
+    "no_automatic_failover_for_consequential_operations": true,
+    "live_execution_requires_separate_operator_configuration_and_transaction_approval": true
+  }
+}
